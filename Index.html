@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<body>
+<h1>Flepper Shop</h1>
+<p>Enter total:</p>
+<input id="total" type="number">
+<button onclick="check()">Check Price</button>
+<h2 id="result"></h2>
+<script>
+function check() {
+let total = Number(document.getElementById("total").value);
+if (total >= 100) {
+let discount = total * 0.1;
+total = total - discount;
+}
+document.getElementById("result").innerText = "You will pay " + total;
+}
+</script>
+</body>
+</html>
